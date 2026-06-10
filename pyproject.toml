@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stitch-prompt-gen"
+version = "0.1.0"
+description = "Génère des briefs de design précis (palette, typographie, architecture des écrans) prêts pour Google Stitch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+stitch-prompt-gen = "stitch_prompt_gen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stitch_prompt_gen*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
